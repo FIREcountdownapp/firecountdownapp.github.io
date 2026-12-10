@@ -1,2 +1,2 @@
 # firecountdownapp.github.io
-Official FIRE Countdown website — Support &amp; Privacy Policy
+Official FIRE in Sight website — Support &amp; Privacy Policy
